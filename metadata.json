@@ -1,0 +1,5 @@
+{
+  "name": "AutoPro - Sistema de Orçamentos",
+  "description": "A comprehensive system for managing quotes for an auto body and paint shop. It allows users to manage customers, vehicles, services, and generate detailed quotes in PDF format.",
+  "requestFramePermissions": []
+}
